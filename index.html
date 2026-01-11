@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibimbap Bliss - Authentic Asian Food</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chewy&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        Order Online Now - <span>No Delivery Fee</span>
+        <a href="#" class="login-btn"><i class="fas fa-user"></i> Log In</a>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <img src="logo.png" alt="Bibimbap Bliss" class="logo-img">
+            </div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#reserve" class="btn btn-outline-red-header">Reservations</a>
+                <a href="#order" class="btn btn-primary">Order Online</a>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero-section">
+        <!-- Top Left - Bibimbap Bowl -->
+        <div class="hero-food hero-food-top-left" id="food-top-left">
+            <img src="Gimbap.png" alt="Bibimbap Bowl" class="food-img">
+        </div>
+
+        <!-- Top Right - Sushi with Chopsticks -->
+        <div class="hero-food hero-food-top-right" id="food-top-right">
+            <img src="Sushi.png" alt="Sushi" class="food-img sushi-img">
+        </div>
+
+        <!-- Bottom Left - Noodles -->
+        <div class="hero-food hero-food-bottom-left" id="food-bottom-left">
+            <img src="Noodle.png" alt="Noodles" class="food-img noodles-img">
+        </div>
+
+        <!-- Bottom Right - Bibimbap Bowl -->
+        <div class="hero-food hero-food-bottom-right" id="food-bottom-right">
+            <img src="Gimbap.png" alt="Bibimbap Bowl" class="food-img">
+        </div>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <h1>THE REAL DEAL<br><span>ON ASIAN FOOD</span></h1>
+            <p>Bibimbap Bliss serves authentic asian food</p>
+            <a href="#menu" class="btn btn-white-outline">Menu</a>
+            <div class="scroll-arrow">
+                <i class="fas fa-arrow-down"></i>
+            </div>
+        </div>
+
+        <button class="chat-btn">
+            <i class="fas fa-comments"></i> Let's Chat!
+        </button>
+    </section>
+
+    <!-- Menu Categories Section -->
+    <section class="menu-categories" id="menu">
+        <div class="category-tags">
+            <span class="tag active">Best Sellers</span>
+            <span class="tag">New Additions</span>
+        </div>
+        <div class="container">
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 80 80" width="80" height="80">
+                            <ellipse cx="40" cy="50" rx="30" ry="15" fill="#E31837" />
+                            <ellipse cx="40" cy="45" rx="28" ry="12" fill="#FFCDD2" />
+                            <path d="M20 35 Q40 20, 60 35" stroke="#E31837" stroke-width="3" fill="none" />
+                            <circle cx="30" cy="42" r="3" fill="#E31837" opacity="0.5" />
+                            <circle cx="50" cy="40" r="2" fill="#E31837" opacity="0.5" />
+                        </svg>
+                    </div>
+                    <h3>Soups</h3>
+                    <p>Our hot soup are Korean flavors with a twist</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 80 80" width="80" height="80">
+                            <ellipse cx="40" cy="55" rx="30" ry="12" fill="#E31837" />
+                            <ellipse cx="40" cy="50" rx="28" ry="10" fill="#FFCDD2" />
+                            <path d="M25 45 Q30 30, 40 45 Q50 30, 55 45" stroke="#E31837" stroke-width="3"
+                                fill="none" />
+                            <line x1="35" y1="25" x2="35" y2="40" stroke="#E31837" stroke-width="2" />
+                            <line x1="45" y1="20" x2="45" y2="38" stroke="#E31837" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Bibimbap</h3>
+                    <p>We make our bibimbap at our restaurant daily</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 80 80" width="80" height="80">
+                            <ellipse cx="40" cy="55" rx="28" ry="10" fill="#E31837" />
+                            <path d="M20 55 Q25 35, 40 30 Q55 35, 60 55" fill="#FFCDD2" />
+                            <path d="M25 50 L40 40 L55 50" stroke="#E31837" stroke-width="2" fill="none" />
+                            <circle cx="35" cy="48" r="2" fill="#E31837" />
+                            <circle cx="45" cy="46" r="2" fill="#E31837" />
+                        </svg>
+                    </div>
+                    <h3>Dumplings</h3>
+                    <p>The best in the West, and that's all we have to say</p>
+                </div>
+            </div>
+            <div class="view-menu-wrapper">
+                <a href="#" class="btn btn-outline-dark">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fresh Authentic Section -->
+    <section class="fresh-section" id="about">
+        <div class="fresh-content-wrapper">
+            <div class="fresh-text">
+                <h2>Fresh.</h2>
+                <h2>Authentic.</h2>
+                <h2 class="underline">Simple.</h2>
+                <p class="fresh-tagline">We're bringing Asian flavors like no one's tasted...</p>
+                <p class="fresh-description">
+                    At Bibimbap Bliss, it's all about bursting flavor and satisfaction. From our chef-curated,
+                    hand-crafted bibimbap to steaming hot dumplings served straight from the kitchen, every dish here is
+                    made fresh and by hand. And it doesn't stop there—our signature sauces, pickled veggies, and
+                    homemade broth all come together to make sure every bite is bold, authentic, and unforgettable.
+                </p>
+            </div>
+            <div class="stamp-badge">
+                <div class="stamp-inner">
+                    <span>FRESH</span>
+                    <span>MADE</span>
+                    <span>DAILY</span>
+                </div>
+            </div>
+        </div>
+        <button class="chat-btn chat-btn-dark">
+            <i class="fas fa-comments"></i> Let's Chat!
+        </button>
+    </section>
+
+    <!-- Reserve & Delivery Section -->
+    <section class="dual-section">
+        <!-- Delivery Card -->
+        <div class="delivery-card">
+            <div class="delivery-icon">
+                <svg viewBox="0 0 100 100" width="80" height="80">
+                    <ellipse cx="50" cy="70" rx="35" ry="12" fill="#E31837" />
+                    <ellipse cx="50" cy="65" rx="32" ry="10" fill="#FFCDD2" />
+                    <path d="M30 60 Q40 45, 50 60 Q60 45, 70 60" stroke="#E31837" stroke-width="3" fill="none" />
+                </svg>
+            </div>
+            <p class="delivery-label">Order Delivery</p>
+            <h3>Our Bibimbap Is<br>Coming Your Way</h3>
+            <a href="#" class="btn btn-outline-red">Get App</a>
+        </div>
+
+        <!-- Reserve Form -->
+        <div class="reserve-card" id="reserve">
+            <h3>Reserve a Table</h3>
+            <p>It may sometimes be on a first-come basis, but when a crowd shows up we'd like to make plans.</p>
+            <form class="reserve-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Guests</label>
+                        <select>
+                            <option>2 guests</option>
+                            <option>3 guests</option>
+                            <option>4 guests</option>
+                            <option>5+ guests</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" placeholder="Enter phone number">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group full-width">
+                        <label>Date</label>
+                        <input type="date">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group full-width">
+                        <label>Location</label>
+                        <select>
+                            <option>Select Location</option>
+                            <option>Downtown</option>
+                            <option>Midtown</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-block">Find a Table</button>
+            </form>
+            <button class="chat-btn-small">
+                <i class="fas fa-comments"></i> Let's Chat!
+            </button>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram-section">
+        <div class="instagram-header">
+            <p>Follow</p>
+            <h3>@bibimbapbliss</h3>
+        </div>
+        <div class="instagram-placeholder">
+            <p>Follow us on Instagram for the latest updates!</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>555-555-5555</p>
+                <p>info@bibimbapbliss.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>500 Terry Francois Street</p>
+                <p>San Francisco, CA 94158</p>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <p>Mon - Fri: 11am - 10pm</p>
+                <p>Sat - Sun: 11am - 11pm</p>
+            </div>
+            <div class="footer-col scroll-top">
+                <button class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    <i class="fas fa-chevron-up"></i>
+                </button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <div class="newsletter">
+                    <p>Subscribe to our newsletter</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter email address here...">
+                        <button class="btn btn-primary-small">Join</button>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p>© 2024 by Bibimbap Bliss. Powered by Good Food</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll-based scale effect for hero food elements
+        const heroSection = document.getElementById('hero-section');
+        const foodTopLeft = document.getElementById('food-top-left');
+        const foodTopRight = document.getElementById('food-top-right');
+        const foodBottomLeft = document.getElementById('food-bottom-left');
+        const foodBottomRight = document.getElementById('food-bottom-right');
+
+        let ticking = false;
+
+        function updateScaleOnScroll() {
+            const scrollY = window.scrollY;
+            const heroHeight = heroSection.offsetHeight;
+            const scrollProgress = Math.min(scrollY / (heroHeight * 0.8), 1);
+
+            // Calculate scale: starts at 1, grows up to 1.5 as you scroll down
+            const scale = 1 + (scrollProgress * 0.5);
+
+            // Calculate translation to make elements move outward as they scale
+            const translate = scrollProgress * 80;
+
+            // Apply transforms - each corner moves outward
+            if (foodTopLeft) {
+                foodTopLeft.style.transform = `scale(${scale}) translate(${-translate}px, ${-translate}px)`;
+            }
+
+            if (foodTopRight) {
+                foodTopRight.style.transform = `scale(${scale}) translate(${translate}px, ${-translate}px)`;
+            }
+
+            if (foodBottomLeft) {
+                foodBottomLeft.style.transform = `scale(${scale}) translate(${-translate}px, ${translate}px)`;
+            }
+
+            if (foodBottomRight) {
+                foodBottomRight.style.transform = `scale(${scale}) translate(${translate}px, ${translate}px)`;
+            }
+
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', function () {
+            if (!ticking) {
+                requestAnimationFrame(updateScaleOnScroll);
+                ticking = true;
+            }
+
+            // Scroll Arrow Fade Logic
+            const scrollArrow = document.querySelector('.scroll-arrow');
+            if (window.scrollY > 20) {
+                scrollArrow.style.opacity = '0';
+                scrollArrow.style.pointerEvents = 'none';
+            } else {
+                scrollArrow.style.opacity = '1'; // Actually we need to respect the CSS animation, but setting opacity inline works over animation usually or we can use a class.
+                scrollArrow.style.pointerEvents = 'auto';
+            }
+        });
+
+        // Initialize on load
+        updateScaleOnScroll();
+    </script>
+</body>
+
+</html>
